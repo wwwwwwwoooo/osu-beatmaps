@@ -30,11 +30,11 @@ Nanamori-chu Goraku-bu<br>
 <a href="https://github.com/wwaa1928/osu-beatmaps/raw/refs/heads/main/Traveling.osz"><img width="85%" src="assets/traveling-get.svg" alt="Download Traveling"></a>
 </td>
 <td align="center" width="50%">
-<a href="https://github.com/wwaa1928/osu-beatmaps/raw/refs/heads/main/365-Ko.osz"><img src="assets/sakurako.jpg" width="100%" alt="Sakurako smiling"></a><br>
+<a href="./365-Ko.osz?raw=true"><img src="assets/sakurako.jpg" width="100%" alt="Sakurako smiling"></a><br>
 <strong>365コ</strong><br>
 Oomuro Sakurako (CV Katou Emiri)<br>
 <code>3:10</code> <code>180 BPM</code><br><br>
-<a href="https://github.com/wwaa1928/osu-beatmaps/raw/refs/heads/main/365-Ko.osz"><img width="85%" src="assets/sakurako-get.svg" alt="Download 365 Ko"></a>
+<a href="./365-Ko.osz?raw=true"><img width="85%" src="assets/sakurako-get.svg" alt="Download 365 Ko"></a>
 </td>
 </tr>
 </table>
@@ -46,7 +46,7 @@ Oomuro Sakurako (CV Katou Emiri)<br>
 | [Oikaze Travelers](https://osu.ppy.sh/beatmapsets/2674218) | **2.61★**<br>Breeze | **3.28★**<br>Takeoff | **3.84★**<br>Tailwind | **5.34★**<br>Skybound | — |
 | Jellyfish | **2.65★**<br>Ripple | **3.20★**<br>Tide | **3.86★**<br>Current | **5.43★**<br>Abyss | — |
 | Traveling | **2.78★**<br>Stroll | **3.24★**<br>Picnic | **3.93★**<br>Trail | **5.58★**<br>Adventure | — |
-| [365 Ko](https://osu.ppy.sh/beatmapsets/2674680) | **2.55★**<br>Day One | **3.32★**<br>Promise | **4.13★**<br>Heartbeat | **5.30★**<br>365 Days | **6.15★**<br>Birthday |
+| [365 Ko](https://osu.ppy.sh/beatmapsets/2674680) | **2.57★**<br>Day One | **3.33★**<br>Promise | **4.12★**<br>Heartbeat | **5.27★**<br>365 Days | **6.09★**<br>Birthday |
 
 Star ratings were calculated without mods using the beatmaps in this repository. Ratings may vary slightly between osu! versions.
 
@@ -55,7 +55,7 @@ Star ratings were calculated without mods using the beatmaps in this repository.
 - **Oikaze Travelers**　Watch the lyrics change color as Franchouchou switches between solos and group vocals.
 - **Jellyfish**　Follow the wave-shaped sliders through three choruses, each with its own rhythm. The jumps get wider in the final chorus.
 - **Traveling**　The closing rock-paper-scissors pattern mirrors the opening one. Around 2:28, look for Kyoko’s train sounds in green while the others talk.
-- **365 Ko**　Tap along as the digits ３・６・５ bounce to the beat. Try Birthday for wider jumps in the chorus.
+- **365 Ko**　On Birthday, the bouncing digits ３・６・５ cue a triangle, a hexagon and a pentagon. On 365 Days, slider tails help you count the same rhythm.
 
 <img src="assets/density.svg" width="100%" alt="Hit objects per five seconds on Insane. Oikaze Travelers has 933 objects, Jellyfish has 1,066, Traveling has 903, and 365 Ko has 667.">
 
