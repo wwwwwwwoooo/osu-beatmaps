@@ -1,0 +1,546 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="5223" viewBox="0 0 940 5223" xml:lang="ja" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Sans, Yu Gothic, Meiryo, sans-serif">
+<title id="title">アイアンフリル「ゼリーフィッシュ」</title>
+<desc id="desc">ビートマップの表示順に並べた歌詞。シオリ #6D6A8F、ユイ #02ACAC、マコト #F88AD7、ヒカリ #C56001、ジュリア #90D424。</desc>
+<!-- 配色の参考　https://namu.wiki/w/ゼリーフィッシュ -->
+<defs>
+  <linearGradient id="cover" x2="0" y2="1"><stop stop-color="#7DE5E6" stop-opacity=".13"/><stop offset="1" stop-color="#7DE5E6" stop-opacity="0"/></linearGradient>
+  <linearGradient id="hj"><stop offset="0.0650" stop-color="#C56001"/><stop offset="0.4350" stop-color="#C56001"/><stop offset="0.5650" stop-color="#90D424"/><stop offset="0.9350" stop-color="#90D424"/></linearGradient>
+  <linearGradient id="ym"><stop offset="0.0650" stop-color="#02ACAC"/><stop offset="0.4350" stop-color="#02ACAC"/><stop offset="0.5650" stop-color="#F88AD7"/><stop offset="0.9350" stop-color="#F88AD7"/></linearGradient>
+  <linearGradient id="ysm"><stop offset="0.0433" stop-color="#02ACAC"/><stop offset="0.2900" stop-color="#02ACAC"/><stop offset="0.3767" stop-color="#6D6A8F"/><stop offset="0.6233" stop-color="#6D6A8F"/><stop offset="0.7100" stop-color="#F88AD7"/><stop offset="0.9567" stop-color="#F88AD7"/></linearGradient>
+  <linearGradient id="smj"><stop offset="0.0433" stop-color="#6D6A8F"/><stop offset="0.2900" stop-color="#6D6A8F"/><stop offset="0.3767" stop-color="#F88AD7"/><stop offset="0.6233" stop-color="#F88AD7"/><stop offset="0.7100" stop-color="#90D424"/><stop offset="0.9567" stop-color="#90D424"/></linearGradient>
+  <linearGradient id="hsj"><stop offset="0.0433" stop-color="#C56001"/><stop offset="0.2900" stop-color="#C56001"/><stop offset="0.3767" stop-color="#6D6A8F"/><stop offset="0.6233" stop-color="#6D6A8F"/><stop offset="0.7100" stop-color="#90D424"/><stop offset="0.9567" stop-color="#90D424"/></linearGradient>
+  <linearGradient id="yhj"><stop offset="0.0433" stop-color="#02ACAC"/><stop offset="0.2900" stop-color="#02ACAC"/><stop offset="0.3767" stop-color="#C56001"/><stop offset="0.6233" stop-color="#C56001"/><stop offset="0.7100" stop-color="#90D424"/><stop offset="0.9567" stop-color="#90D424"/></linearGradient>
+  <linearGradient id="symhj"><stop offset="0.0260" stop-color="#6D6A8F"/><stop offset="0.1740" stop-color="#6D6A8F"/><stop offset="0.2260" stop-color="#02ACAC"/><stop offset="0.3740" stop-color="#02ACAC"/><stop offset="0.4260" stop-color="#F88AD7"/><stop offset="0.5740" stop-color="#F88AD7"/><stop offset="0.6260" stop-color="#C56001"/><stop offset="0.7740" stop-color="#C56001"/><stop offset="0.8260" stop-color="#90D424"/><stop offset="0.9740" stop-color="#90D424"/></linearGradient>
+</defs>
+<rect width="940" height="5223" fill="#070C16"/>
+<rect width="940" height="300" fill="url(#cover)"/>
+<g transform="translate(810,33)" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M-41 42 A41 41 0 0 1 41 42 Q31 53 21 42 T0 42 T-21 42 T-41 42 Z" fill="#123443" stroke="#58D8D7"/>
+    <path d="M-26 26 Q-23 18 -12 13" stroke="#BAFFFC"/>
+    <path d="M-26 49 C-37 61 -15 72 -29 83 M0 49 C-11 68 14 70 0 89 M26 49 C15 60 37 66 23 80" stroke="#F88AD7"/>
+    <circle cx="69" cy="16" r="7" stroke="#90D424"/><circle cx="57" cy="40" r="3" fill="#90D424"/>
+    <circle cx="-65" cy="62" r="6" stroke="#02ACAC"/><circle cx="-77" cy="44" r="3" fill="#02ACAC"/>
+  </g>
+<text x="44" y="54" font-size="21" font-weight="bold" letter-spacing="2" fill="#7DE5E6">アイアンフリル</text>
+<text x="42" y="121" font-size="52" font-weight="bold" fill="#FCFDFF">ゼリーフィッシュ</text>
+<path d="M44 154H896" stroke="#2A3142"/>
+<g transform="translate(44 198)">
+  <rect y="-15" width="15" height="40" rx="7.5" fill="#6D6A8F"/>
+  <text x="25" font-size="19" font-weight="bold" fill="#F3F6FF">シオリ</text>
+  <text x="25" y="25" font-family="monospace" font-size="16" fill="#B8C4D8">#6D6A8F</text>
+</g>
+<g transform="translate(214 198)">
+  <rect y="-15" width="15" height="40" rx="7.5" fill="#02ACAC"/>
+  <text x="25" font-size="19" font-weight="bold" fill="#F3F6FF">ユイ</text>
+  <text x="25" y="25" font-family="monospace" font-size="16" fill="#B8C4D8">#02ACAC</text>
+</g>
+<g transform="translate(384 198)">
+  <rect y="-15" width="15" height="40" rx="7.5" fill="#F88AD7"/>
+  <text x="25" font-size="19" font-weight="bold" fill="#F3F6FF">マコト</text>
+  <text x="25" y="25" font-family="monospace" font-size="16" fill="#B8C4D8">#F88AD7</text>
+</g>
+<g transform="translate(554 198)">
+  <rect y="-15" width="15" height="40" rx="7.5" fill="#C56001"/>
+  <text x="25" font-size="19" font-weight="bold" fill="#F3F6FF">ヒカリ</text>
+  <text x="25" y="25" font-family="monospace" font-size="16" fill="#B8C4D8">#C56001</text>
+</g>
+<g transform="translate(724 198)">
+  <rect y="-15" width="15" height="40" rx="7.5" fill="#90D424"/>
+  <text x="25" font-size="19" font-weight="bold" fill="#F3F6FF">ジュリア</text>
+  <text x="25" y="25" font-family="monospace" font-size="16" fill="#B8C4D8">#90D424</text>
+</g>
+<path d="M44 251H896" stroke="#2A3142"/>
+<g font-size="16" fill="#A0ADC4" font-weight="bold">
+  <text x="45" y="289">時間</text>
+  <text x="127" y="289">メンバー</text>
+  <text x="338" y="289">歌詞</text>
+</g>
+<g transform="translate(0 340)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">0:20</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">シオリ</text>
+  <text x="338" font-size="29" font-weight="bold" fill="#6D6A8F" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">突然降りだした</text>
+</g>
+<g transform="translate(0 387)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">0:24</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ヒカリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hj)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">（天気雨）</text>
+</g>
+<g transform="translate(0 434)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">0:25</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">全員</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#symhj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">やがて虹に変わる頃</text>
+</g>
+<g transform="translate(0 481)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">0:31</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">シオリ</text>
+  <text x="338" font-size="29" font-weight="bold" fill="#6D6A8F" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">新たな</text>
+</g>
+<g transform="translate(0 528)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">0:32</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">（季節に）</text>
+</g>
+<g transform="translate(0 575)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">0:34</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">シオリ</text>
+  <text x="338" font-size="29" font-weight="bold" fill="#6D6A8F" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">世界は</text>
+</g>
+<g transform="translate(0 622)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">0:35</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ヒカリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hj)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">（色づく）</text>
+</g>
+<g transform="translate(0 669)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">0:37</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">シオリ</text>
+  <text x="338" font-size="29" font-weight="bold" fill="#6D6A8F" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">夏の始まりへ</text>
+</g>
+<g transform="translate(0 716)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">0:40</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">駆けてゆく</text>
+</g>
+<path d="M44 746H896" stroke="#2A3142"/>
+<g transform="translate(0 796)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">0:42</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="#90D424" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">臆病な言葉は</text>
+</g>
+<g transform="translate(0 843)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">0:46</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・シオリ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ysm)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">（波の向こう）</text>
+</g>
+<g transform="translate(0 890)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">0:48</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ヒカリ</text>
+  <text x="338" font-size="29" font-weight="bold" fill="#C56001" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">さらわれて消えてしまえ</text>
+</g>
+<g transform="translate(0 937)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">0:52</text>
+  <text x="127" y="-2" font-size="16" fill="#CCDAED">シオリ・マコト・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#smj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">（アテンション）</text>
+</g>
+<g transform="translate(0 984)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">0:53</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ</text>
+  <text x="338" font-size="29" font-weight="bold" fill="#02ACAC" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">何度も</text>
+</g>
+<g transform="translate(0 1031)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">0:55</text>
+  <text x="127" y="-2" font-size="16" fill="#CCDAED">ヒカリ・シオリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hsj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">（なくして）</text>
+</g>
+<g transform="translate(0 1078)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">0:56</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="#F88AD7" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">何度も</text>
+</g>
+<g transform="translate(0 1125)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">0:57</text>
+  <text x="127" y="-2" font-size="17" fill="#CCDAED">ユイ・ヒカリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#yhj)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">（見つけて）</text>
+</g>
+<g transform="translate(0 1172)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">0:59</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">全員</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#symhj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">人を好きになるのって</text>
+</g>
+<g transform="translate(0 1219)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">1:03</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">全員</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#symhj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">不思議</text>
+</g>
+<path d="M44 1249H896" stroke="#2A3142"/>
+<g transform="translate(0 1299)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">1:04</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ヒカリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hj)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">このまま魚になって</text>
+</g>
+<g transform="translate(0 1346)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">1:07</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">海の中を泳ごう</text>
+</g>
+<g transform="translate(0 1393)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">1:10</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ヒカリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hj)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">君を思い描くたび</text>
+</g>
+<g transform="translate(0 1440)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">1:12</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">Ａｈ…</text>
+</g>
+<g transform="translate(0 1487)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">1:14</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">溺れそうなくらい</text>
+</g>
+<g transform="translate(0 1534)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">1:18</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ヒカリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hj)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">心が</text>
+</g>
+<g transform="translate(0 1581)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">1:19</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">シオリ</text>
+  <text x="338" font-size="29" font-weight="bold" fill="#6D6A8F" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">ギュッてなる</text>
+</g>
+<path d="M44 1611H896" stroke="#2A3142"/>
+<g transform="translate(0 1661)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">1:21</text>
+  <text x="127" y="-2" font-size="16" fill="#CCDAED">ヒカリ・シオリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hsj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">君と夏の太陽</text>
+</g>
+<g transform="translate(0 1708)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">1:23</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">（浴びて）</text>
+</g>
+<g transform="translate(0 1755)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">1:24</text>
+  <text x="127" y="-2" font-size="16" fill="#CCDAED">ヒカリ・シオリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hsj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">どこまでも深く</text>
+</g>
+<g transform="translate(0 1802)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">1:26</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">（深く）</text>
+</g>
+<g transform="translate(0 1849)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">1:26</text>
+  <text x="127" y="-2" font-size="16" fill="#CCDAED">ヒカリ・シオリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hsj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">恋に落ちてゆく</text>
+</g>
+<g transform="translate(0 1896)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">1:29</text>
+  <text x="127" y="-2" font-size="16" fill="#CCDAED">ヒカリ・シオリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hsj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">泳ぎ疲れてみたくなる</text>
+</g>
+<path d="M44 1926H896" stroke="#2A3142"/>
+<g transform="translate(0 1976)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">1:32</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">君と夢の珊瑚礁</text>
+</g>
+<g transform="translate(0 2023)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">1:34</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ヒカリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hj)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">（抜けて）</text>
+</g>
+<g transform="translate(0 2070)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">1:35</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">始まりがゆらり</text>
+</g>
+<g transform="translate(0 2117)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">1:37</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ヒカリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hj)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">（揺れる）</text>
+</g>
+<g transform="translate(0 2164)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">1:37</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">振り向いた笑顔</text>
+</g>
+<g transform="translate(0 2211)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">1:40</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">プリズムよりも綺麗</text>
+</g>
+<path d="M44 2241H896" stroke="#2A3142"/>
+<g transform="translate(0 2291)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">1:43</text>
+  <text x="127" y="-2" font-size="16" fill="#CCDAED">ヒカリ・シオリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hsj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">あと少しだけ</text>
+</g>
+<g transform="translate(0 2338)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">1:45</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">もう少しだけ</text>
+</g>
+<g transform="translate(0 2385)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">1:46</text>
+  <text x="127" y="-2" font-size="16" fill="#CCDAED">ヒカリ・シオリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hsj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">近づいてみたいけれど</text>
+</g>
+<g transform="translate(0 2432)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">1:49</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・シオリ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ysm)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">触れたら消えてしまう</text>
+</g>
+<g transform="translate(0 2479)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">1:52</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">全員</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#symhj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">恋するジェリーフィッシュ</text>
+</g>
+<path d="M44 2509H896" stroke="#2A3142"/>
+<g transform="translate(0 2559)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">2:09</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="#90D424" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">真っ白なシャツ着た</text>
+</g>
+<g transform="translate(0 2606)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">2:12</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・シオリ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ysm)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">（君はまるで）</text>
+</g>
+<g transform="translate(0 2653)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">2:14</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ヒカリ</text>
+  <text x="338" font-size="29" font-weight="bold" fill="#C56001" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">人魚のように素敵で</text>
+</g>
+<g transform="translate(0 2700)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">2:18</text>
+  <text x="127" y="-2" font-size="16" fill="#CCDAED">シオリ・マコト・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#smj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">（エモーション）</text>
+</g>
+<g transform="translate(0 2747)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">2:20</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ</text>
+  <text x="338" font-size="29" font-weight="bold" fill="#02ACAC" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">真珠の</text>
+</g>
+<g transform="translate(0 2794)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">2:21</text>
+  <text x="127" y="-2" font-size="16" fill="#CCDAED">ヒカリ・シオリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hsj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">（光も）</text>
+</g>
+<g transform="translate(0 2841)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">2:23</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="#F88AD7" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">花火の</text>
+</g>
+<g transform="translate(0 2888)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">2:24</text>
+  <text x="127" y="-2" font-size="17" fill="#CCDAED">ユイ・ヒカリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#yhj)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">（派手さも）</text>
+</g>
+<g transform="translate(0 2935)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">2:25</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">全員</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#symhj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">君にはかなわないの</text>
+</g>
+<g transform="translate(0 2982)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">2:29</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">全員</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#symhj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">だろう</text>
+</g>
+<path d="M44 3012H896" stroke="#2A3142"/>
+<g transform="translate(0 3062)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">2:31</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ヒカリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hj)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">ふたりで魚になって</text>
+</g>
+<g transform="translate(0 3109)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">2:33</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">海の中泳ぎたい</text>
+</g>
+<g transform="translate(0 3156)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">2:36</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ヒカリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hj)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">想像した後は</text>
+</g>
+<g transform="translate(0 3203)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">2:39</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">Ａｈ…</text>
+</g>
+<g transform="translate(0 3250)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">2:40</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">水しぶきのように</text>
+</g>
+<g transform="translate(0 3297)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">2:44</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ヒカリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hj)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">全てが</text>
+</g>
+<g transform="translate(0 3344)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">2:46</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">シオリ</text>
+  <text x="338" font-size="29" font-weight="bold" fill="#6D6A8F" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">シュワってなる</text>
+</g>
+<path d="M44 3374H896" stroke="#2A3142"/>
+<g transform="translate(0 3424)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">2:47</text>
+  <text x="127" y="-2" font-size="16" fill="#CCDAED">ヒカリ・シオリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hsj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">君と白い砂浜</text>
+</g>
+<g transform="translate(0 3471)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">2:49</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">（走る）</text>
+</g>
+<g transform="translate(0 3518)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">2:50</text>
+  <text x="127" y="-2" font-size="16" fill="#CCDAED">ヒカリ・シオリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hsj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">憧れは遠く</text>
+</g>
+<g transform="translate(0 3565)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">2:52</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">（遠く）</text>
+</g>
+<g transform="translate(0 3612)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">2:53</text>
+  <text x="127" y="-2" font-size="16" fill="#CCDAED">ヒカリ・シオリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hsj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">肌が焼けるたび</text>
+</g>
+<g transform="translate(0 3659)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">2:55</text>
+  <text x="127" y="-2" font-size="16" fill="#CCDAED">ヒカリ・シオリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hsj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">ジリジリ心じれてゆく</text>
+</g>
+<path d="M44 3689H896" stroke="#2A3142"/>
+<g transform="translate(0 3739)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">2:58</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">君と薫る潮風</text>
+</g>
+<g transform="translate(0 3786)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">3:01</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ヒカリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hj)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">（浴びて）</text>
+</g>
+<g transform="translate(0 3833)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">3:01</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">なびく髪ふわり</text>
+</g>
+<g transform="translate(0 3880)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">3:03</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ヒカリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hj)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">（揺れる）</text>
+</g>
+<g transform="translate(0 3927)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">3:04</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">時を止めたくて</text>
+</g>
+<g transform="translate(0 3974)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">3:07</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">思わず息を止めた</text>
+</g>
+<path d="M44 4004H896" stroke="#2A3142"/>
+<g transform="translate(0 4054)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">3:10</text>
+  <text x="127" y="-2" font-size="16" fill="#CCDAED">ヒカリ・シオリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hsj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">波で遊んだ</text>
+</g>
+<g transform="translate(0 4101)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">3:11</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">子供のように</text>
+</g>
+<g transform="translate(0 4148)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">3:12</text>
+  <text x="127" y="-2" font-size="16" fill="#CCDAED">ヒカリ・シオリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hsj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">無邪気になれない僕は</text>
+</g>
+<g transform="translate(0 4195)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">3:15</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・シオリ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ysm)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">ただの友達のまま</text>
+</g>
+<g transform="translate(0 4242)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">3:18</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">全員</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#symhj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">恋するジェリーフィッシュ</text>
+</g>
+<path d="M44 4272H896" stroke="#2A3142"/>
+<g transform="translate(0 4322)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">3:37</text>
+  <text x="127" y="-2" font-size="16" fill="#CCDAED">ヒカリ・シオリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hsj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">君と夏の太陽</text>
+</g>
+<g transform="translate(0 4369)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">3:40</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">（浴びて）</text>
+</g>
+<g transform="translate(0 4416)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">3:40</text>
+  <text x="127" y="-2" font-size="16" fill="#CCDAED">ヒカリ・シオリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hsj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">どこまでも深く</text>
+</g>
+<g transform="translate(0 4463)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">3:42</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">（深く）</text>
+</g>
+<g transform="translate(0 4510)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">3:43</text>
+  <text x="127" y="-2" font-size="16" fill="#CCDAED">ヒカリ・シオリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hsj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">恋に落ちてゆく</text>
+</g>
+<g transform="translate(0 4557)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">3:46</text>
+  <text x="127" y="-2" font-size="16" fill="#CCDAED">ヒカリ・シオリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hsj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">泳ぎ疲れてみたくなる</text>
+</g>
+<path d="M44 4587H896" stroke="#2A3142"/>
+<g transform="translate(0 4637)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">3:49</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">君と夢の珊瑚礁</text>
+</g>
+<g transform="translate(0 4684)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">3:51</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ヒカリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hj)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">（抜けて）</text>
+</g>
+<g transform="translate(0 4731)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">3:51</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">始まりがゆらり</text>
+</g>
+<g transform="translate(0 4778)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">3:54</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ヒカリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hj)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">（揺れる）</text>
+</g>
+<g transform="translate(0 4825)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">3:54</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">振り向いた笑顔</text>
+</g>
+<g transform="translate(0 4872)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">3:57</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">プリズムよりも綺麗</text>
+</g>
+<path d="M44 4902H896" stroke="#2A3142"/>
+<g transform="translate(0 4952)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">4:00</text>
+  <text x="127" y="-2" font-size="16" fill="#CCDAED">ヒカリ・シオリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hsj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">あと少しだけ</text>
+</g>
+<g transform="translate(0 4999)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">4:01</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ym)" stroke="#FFFFFF" stroke-opacity=".12" stroke-width=".75">もう少しだけ</text>
+</g>
+<g transform="translate(0 5046)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">4:03</text>
+  <text x="127" y="-2" font-size="16" fill="#CCDAED">ヒカリ・シオリ・ジュリア</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#hsj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">近づいてみたいけれど</text>
+</g>
+<g transform="translate(0 5093)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">4:05</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">ユイ・シオリ・マコト</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#ysm)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">触れたら消えてしまう</text>
+</g>
+<g transform="translate(0 5140)">
+  <text x="44" y="-2" fill="#95A2BA" font-size="17" font-family="monospace">4:08</text>
+  <text x="127" y="-2" font-size="18" fill="#CCDAED">全員</text>
+  <text x="338" font-size="29" font-weight="bold" fill="url(#symhj)" stroke="#FFFFFF" stroke-opacity=".33" stroke-width=".75">恋するジェリーフィッシュ</text>
+</g>
+<path d="M44 5187h166.4" stroke-width="4" stroke="#6D6A8F"/>
+<path d="M214.4 5187h166.4" stroke-width="4" stroke="#02ACAC"/>
+<path d="M384.8 5187h166.4" stroke-width="4" stroke="#F88AD7"/>
+<path d="M555.2 5187h166.4" stroke-width="4" stroke="#C56001"/>
+<path d="M725.6 5187h166.4" stroke-width="4" stroke="#90D424"/>
+</svg>
